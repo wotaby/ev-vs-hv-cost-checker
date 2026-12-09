@@ -1,0 +1,8 @@
+[
+ {"id":"T01","input":{},"expect":{"evTotal":4720850,"hvTotal":4644655,"gasTotal":4429671,"cheapest":"GAS","evPerKm":7.8,"hvPerKm":7.81,"gasPerKm":12.27,"breakevenKm":1686300}},
+ {"id":"T02","input":{"cevActive":false},"expect":{"evTotal":5570850,"hvTotal":4644655,"gasTotal":4429671,"cheapest":"GAS","evInitial":4900000,"breakevenKm":20386300}},
+ {"id":"T03","input":{"homeChargeRatio":0,"homeChargerCost":0,"publicPlan":"visitor_normal","cevActive":false},"expect":{"evTotal":5997517,"hvTotal":4644655,"gasTotal":4429671,"cheapest":"GAS","evEnergy":916667,"evPerKm":18.33,"fuelReversal":true,"breakevenKm":null}},
+ {"id":"T04","input":{"years":3,"includeClawback":true},"expect":{"evTotal":4642750,"hvTotal":4301873,"gasTotal":3987643,"cheapest":"GAS","clawbackRisk":212500,"evInitial":4262500,"evTax":56250}},
+ {"id":"T05","input":{"evPrice":2600000,"cevSubsidy":550000,"evKwhKm":7.5,"evTaxBase":10800,"hvPrice":2200000,"hvKmL":25.0,"hvTaxBase":10800,"hvWeightDiscountPct":50,"gasCarPrice":1750000,"gasKmL":18.0,"gasTaxBase":10800,"years":8,"annualKm":15000,"homeChargeRatio":100,"weightTax3yr":9900,"weightTax2yr":6600},"expect":{"evTotal":2977500,"hvTotal":3495790,"gasTotal":3411433,"cheapest":"EV","evPerKm":4.13,"hvPerKm":6.87,"gasPerKm":9.54,"breakevenKm":0}},
+ {"id":"T06","input":{"annualKm":0,"homeChargeRatio":50,"publicPlan":"emp_light","evWinterPenaltyPct":20,"cevActive":false},"expect":{"evTotal":5281830,"hvTotal":4254200,"gasTotal":3816100,"cheapest":"GAS","evEnergy":100980,"evPerKm":0.0,"breakevenKm":null}}
+]
